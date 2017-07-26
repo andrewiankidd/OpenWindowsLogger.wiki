@@ -15,17 +15,19 @@ There are some extra features for usability, they are:
 2. **External Filter List**
    Enabling this option tells OWL to take not of all manually entered window titles, which can then be compared against during logging iterations. This probably won't need to be used in conjunction with Filter Existing Windows, but is better for edge cases where you're keeping track of multiple windows but don't want to do a mass ignore.
 
-3. **Auto Open Log**
+3. **Auto Open Log**                        
    This one is pretty simple, it just executes the log file when logging is stopped. The system itself will handle which program to use to open the text file, so it should open with the default/assigned software.
 
-4. **Suppress Duplicates**
+4. **Suppress Duplicates**                    
    When a window is logged it is added to the filter, to prevent it being listed multiple times
 
 
 ### Command Line
 
-**C:\OWL\OpenWindowsLogger.exe /t 10**
-Would run owl for 10secs then exit out
+* **Run for X seconds and quit**
 
-**C:\OWL\OpenWindowsLogger.exe /f "PropertiesWindow.txt"**
-would set the filename
+Command: C:\OWL\OpenWindowsLogger.exe /t 10
+
+* **Set the filename manually**
+
+Command: C:\OWL\OpenWindowsLogger.exe /f "PropertiesWindow.txt"
