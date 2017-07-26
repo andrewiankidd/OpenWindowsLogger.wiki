@@ -18,4 +18,14 @@ There are some extra features for usability, they are:
 3. **Auto Open Log**
    This one is pretty simple, it just executes the log file when logging is stopped. The system itself will handle which program to use to open the text file, so it should open with the default/assigned software.
 
+4. **Suppress Duplicates**
+   When a window is logged it is added to the filter, to prevent it being listed multiple times
 
+
+### Command Line
+
+**C:\OWL\OpenWindowsLogger.exe /t 10**
+Would run owl for 10secs then exit out
+
+**C:\OWL\OpenWindowsLogger.exe /f "PropertiesWindow.txt"**
+would set the filename
