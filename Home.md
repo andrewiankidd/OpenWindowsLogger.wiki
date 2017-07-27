@@ -23,11 +23,41 @@ There are some extra features for usability, they are:
 
 
 ### Command Line
+**command** "/T":
 
-* **Run for X seconds and quit**
+  Sets time out in seconds
 
-Command: C:\OWL\OpenWindowsLogger.exe /t 10
 
-* **Set the filename manually**
+**command** "/L":
 
-Command: C:\OWL\OpenWindowsLogger.exe /f "PropertiesWindow.txt"
+  sets log path
+
+
+**command** "/K":
+
+  shoud log keys? (true|false)
+
+
+**command** "/H":
+
+  shoud output html? (true|false)
+
+
+**command** "/F":
+
+  shoud filter existing windows? (true|false)
+
+
+**command** "/E":
+
+  shoud use filter.txt? (true|false)
+
+
+**command** "/A":
+
+  shoud should open log automatically (true|false)
+
+
+**command** "/S":
+
+  shoud suppress duplicate entries (true|false)
